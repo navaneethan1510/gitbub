@@ -5,7 +5,7 @@ const defaultMenu = [
     category: "Pizza",
     price: 10.99,
     rating: 4.8,
-    description: "Tomato basil sauce, mozzarella, olive oil, and fresh basil.",
+    description: "Tomato basil sauce, mozzarella, olive oil, and fresh rice.",
     image: "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80"
   },
   {
